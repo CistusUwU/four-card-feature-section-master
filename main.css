@@ -1,0 +1,136 @@
+:root{
+    --Red: hsl(0, 78%, 62%);
+    --Cyan: hsl(180, 62%, 55%);
+    --Orange: hsl(34, 97%, 64%);
+    --Blue: hsl(212, 86%, 64%);
+    --Grey-500: hsl(234, 12%, 34%);
+    --Grey-400: hsl(212, 6%, 44%);
+    --White: hsl(0, 0%, 100%)
+}
+
+body{
+    background-color: rgba(245, 245, 245, 0.493);
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 88px;
+    width: 28%;
+    text-align: center;
+}
+
+.header__heading{
+    font-size: 32px;
+}
+
+.header__title{
+    color: var(--Grey-400);
+    font-weight: 200;
+    margin-bottom: -4px;
+}
+
+.header__hightlight{
+    font-weight: 600;
+    color: var(--Grey-500);
+
+}
+
+.header__description{
+    color: var(--Grey-400);
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.feature{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.feature__cards{
+    background-color: var(--White);
+    border-top: solid 4px;
+    border-radius: 5px;
+    margin: 14px 14px;
+    padding: 24px 26px;
+    box-shadow: 1px 11px 8px rgba(5, 16, 39, 0.082), 0 1px 3px rgba(0, 0, 0, 0.06);
+    max-width: 260px;
+}
+
+.feature__cards--supervisor{
+    border-top-color: var(--Cyan);
+}
+
+.feature__cards--teambuilder{
+    border-top-color: var(--Red);
+}
+
+.feature__cards--karma{
+    border-top-color: var(--Orange) ;
+}
+
+.feature__cards--calculator{
+    border-top-color: var(--Blue);
+}
+
+
+.feature__title{
+    color: var(--Grey-500);
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.feature__description{
+    color: var(--Grey-400);
+    font-weight: 400;
+    font-size: 12px;
+    margin: 4px 0;
+}
+
+.feature__icon{
+    float: right;
+    padding: 20px 4px;
+    width: 22%;
+}
+
+.col{
+    display: flex;
+    flex-direction: column;
+    flex:1;
+}
+
+@media (max-width: 1024px) and (min-width: 769px){
+    .feature{
+        flex-direction: column;
+    }
+    .header{
+        width: 45%;
+    }
+}
+
+@media (max-width: 768px){
+
+    .header__description{
+        font-size: 20px;
+    }
+    .feature{
+        flex-direction: column;
+    }
+
+    .header{
+        width: 80%;
+    }
+
+}
